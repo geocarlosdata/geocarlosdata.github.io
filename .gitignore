@@ -1,0 +1,7 @@
+# Personal data — do not publish
+Profile.pdf
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
