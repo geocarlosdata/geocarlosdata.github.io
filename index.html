@@ -89,8 +89,7 @@
   .sk{border:1px solid var(--line);border-radius:12px;padding:16px 18px;background:rgba(15,16,32,.45)}
   .sk h3{font-family:var(--sans);font-size:13px;color:var(--cyan);margin:0 0 10px;letter-spacing:.02em;
     text-transform:uppercase;font-weight:700}
-  .sk ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:7px}
-  .sk li{font-size:12.5px;color:#cfcfe6;border:1px solid var(--line2);border-radius:7px;padding:5px 10px;background:#0c0c18}
+  .sk .sklist{margin:0;font-size:13.5px;color:#cfcfe6;line-height:1.85;word-spacing:.5px}
 
   /* experience */
   .exp{display:flex;flex-direction:column;gap:14px}
@@ -142,13 +141,13 @@
       <!-- HERO -->
       <p class="cmd"><span class="u">carlos@dept</span><span class="d">:</span><span class="p">~</span><span class="d">$</span> <span class="c">whoami</span></p>
       <h1>Carlos<br>Alvarado</h1>
-      <p class="role">// Senior Data Technology <b>@ DEPT®</b> · ex–Scale AI<span class="cur"></span></p>
+      <p class="role">// Senior Data Technology <b>@ DEPT®</b> · ex Data Analytics Coordinator @ Scale AI<span class="cur"></span></p>
       <p class="loc"><span class="en">📍 Buenos Aires, Argentina · Remote</span><span class="es">📍 Buenos Aires, Argentina · Remoto</span></p>
       <p class="bio">
         <span class="en">Data analyst who turns messy, multi-source information into <b>clear, automated, decision-ready insight</b>. I live in SQL — Snowflake, PostgreSQL, Redash — and I automate the boring parts. At Scale AI I built a GenAI org's data infrastructure from scratch and drove <b>$5.2M+</b> in cost savings. I also bring a geographer's <b>spatial perspective</b> to analytical work.</span>
         <span class="es">Analista de datos que convierte información dispersa y de múltiples fuentes en <b>insight claro, automatizado y listo para decidir</b>. Vivo en SQL — Snowflake, PostgreSQL, Redash — y automatizo lo tedioso. En Scale AI construí desde cero la infraestructura de datos de una organización GenAI y generé <b>$5.2M+</b> en ahorros. También aporto la <b>perspectiva espacial</b> de un geógrafo al análisis.</span>
       </p>
-      <div class="chips"><span>SQL</span><span>ETL</span><span class="en" style="display:inline-block">Data Automation</span><span class="es" style="display:inline-block">Automatización</span><span>Power BI</span><span>Snowflake</span><span>Airtable</span><span>GIS</span></div>
+      <div class="chips"><span>SQL</span><span>Python</span><span>ETL</span><span class="en" style="display:inline-block">Data Automation</span><span class="es" style="display:inline-block">Automatización</span><span>Power BI</span><span>Snowflake</span><span>Airtable</span><span>GIS</span></div>
 
       <!-- STATS -->
       <p class="cmd"><span class="u">carlos@dept</span><span class="d">:</span><span class="p">~</span><span class="d">$</span> <span class="c">cat impact.json</span></p>
@@ -167,12 +166,13 @@
           <div class="top">
             <div>
               <div class="t">Senior Data Technology · <span class="co">DEPT®</span></div>
-              <div class="sub"><span class="en">Data engineering, automation &amp; reporting</span><span class="es">Ingeniería de datos, automatización y reportes</span></div>
+              <div class="sub"><span class="en">Reporting migration · data infrastructure · paid media analytics</span><span class="es">Migración de reportes · infraestructura de datos · analítica de paid media</span></div>
             </div>
             <div class="dt"><span class="en">Dec 2025 — Present</span><span class="es">Dic 2025 — Presente</span></div>
           </div>
           <ul>
-            <li><span class="en">Building and automating data workflows and reporting pipelines that support strategic, data-driven decisions across the organization.</span><span class="es">Construyo y automatizo flujos de datos y pipelines de reportes que respaldan decisiones estratégicas basadas en datos en toda la organización.</span></li>
+            <li><span class="en">Migrated full reporting systems and built data infrastructure from scratch.</span><span class="es">Migré sistemas completos de reporting y construí la infraestructura de datos desde cero.</span></li>
+            <li><span class="en">Ran security reviews and shaped the <b>paid media analytics</b> the team relies on.</span><span class="es">Realicé revisiones de seguridad y di forma a la <b>analítica de paid media</b> que usa el equipo.</span></li>
           </ul>
         </div>
 
@@ -212,12 +212,18 @@
       <!-- SKILLS -->
       <p class="cmd" id="skills"><span class="u">carlos@dept</span><span class="d">:</span><span class="p">~</span><span class="d">$</span> <span class="c">ls -R skills/</span></p>
       <div class="skills">
-        <div class="sk"><h3><span class="en">Query &amp; Analysis</span><span class="es">Consulta y Análisis</span></h3><ul><li>SQL</li><li><span class="en">Advanced Excel</span><span class="es">Excel Avanzado</span></li><li><span class="en">Data Modeling</span><span class="es">Modelado de Datos</span></li><li><span class="en">Data Analysis</span><span class="es">Análisis de Datos</span></li></ul></div>
-        <div class="sk"><h3><span class="en">Warehouses &amp; DBs</span><span class="es">Warehouses y BDs</span></h3><ul><li>Snowflake</li><li>PostgreSQL</li><li>Redash</li></ul></div>
-        <div class="sk"><h3><span class="en">BI &amp; Visualization</span><span class="es">BI y Visualización</span></h3><ul><li>Power BI</li><li>Tableau</li><li>Google Data Studio</li><li>Airtable</li></ul></div>
-        <div class="sk"><h3><span class="en">Automation &amp; ETL</span><span class="es">Automatización y ETL</span></h3><ul><li><span class="en">Workflow Automation</span><span class="es">Automatización de Flujos</span></li><li><span class="en">Custom Scripts</span><span class="es">Scripts Propios</span></li><li><span class="en">ETL Pipelines</span><span class="es">Pipelines ETL</span></li></ul></div>
-        <div class="sk"><h3><span class="en">Spatial / GIS</span><span class="es">Espacial / GIS</span></h3><ul><li>GIS</li><li><span class="en">Territorial Management</span><span class="es">Gestión Territorial</span></li><li><span class="en">Topographic Surveying</span><span class="es">Relevamiento Topográfico</span></li></ul></div>
-        <div class="sk"><h3><span class="en">Leadership</span><span class="es">Liderazgo</span></h3><ul><li><span class="en">Team Leadership</span><span class="es">Liderazgo de Equipos</span></li><li><span class="en">SQL Training</span><span class="es">Capacitación en SQL</span></li><li><span class="en">Stakeholder Management</span><span class="es">Gestión de Stakeholders</span></li></ul></div>
+        <div class="sk"><h3><span class="en">Query &amp; Analysis</span><span class="es">Consulta y Análisis</span></h3>
+          <p class="sklist"><span class="en">SQL / Python / BigQuery / Advanced Excel / Data Modeling / Data Analysis</span><span class="es">SQL / Python / BigQuery / Excel Avanzado / Modelado de Datos / Análisis de Datos</span></p></div>
+        <div class="sk"><h3><span class="en">Warehouses &amp; Databases</span><span class="es">Warehouses y Bases de Datos</span></h3>
+          <p class="sklist">Snowflake / PostgreSQL / AWS / GCP</p></div>
+        <div class="sk"><h3><span class="en">BI &amp; Visualization</span><span class="es">BI y Visualización</span></h3>
+          <p class="sklist">Power BI / Tableau / LookML / Metabase / Redash / Google Data Studio / Airtable</p></div>
+        <div class="sk"><h3><span class="en">Automation &amp; ETL</span><span class="es">Automatización y ETL</span></h3>
+          <p class="sklist"><span class="en">Workflow Automation / Custom Scripts / ETL Pipelines</span><span class="es">Automatización de Flujos / Scripts Propios / Pipelines ETL</span></p></div>
+        <div class="sk"><h3><span class="en">Spatial / GIS</span><span class="es">Espacial / GIS</span></h3>
+          <p class="sklist"><span class="en">GIS / Territorial Management / Topographic Surveying</span><span class="es">GIS / Gestión Territorial / Relevamiento Topográfico</span></p></div>
+        <div class="sk"><h3><span class="en">Leadership</span><span class="es">Liderazgo</span></h3>
+          <p class="sklist"><span class="en">Team Leadership / SQL Training / Stakeholder Management</span><span class="es">Liderazgo de Equipos / Capacitación en SQL / Gestión de Stakeholders</span></p></div>
       </div>
 
       <!-- CONTACT -->
