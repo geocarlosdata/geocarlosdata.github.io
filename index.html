@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Carlos Alvarado — Senior Data Technology</title>
-<meta name="description" content="Carlos Alvarado — Senior Data Technology at DEPT®. SQL, ETL, data automation and GIS. Drove $5.2M+ in cost savings at Scale AI.">
+<title>Carlos Alvarado · Senior Data Technology</title>
+<meta name="description" content="Carlos Alvarado · Senior Data Technology at DEPT®. SQL, ETL, data automation and GIS. Drove $5.2M+ in cost savings at Scale AI.">
 <style>
   :root{
     --bg:#07070c; --card:#0f1020; --card2:#0b0b16; --line:#20203a; --line2:#2a2a48;
@@ -75,6 +75,48 @@
   .chips span{font-size:12.5px;padding:7px 13px;border-radius:999px;color:#dcd3ff;
     border:1px solid rgba(124,58,237,.45);background:linear-gradient(rgba(124,58,237,.14),rgba(34,211,238,.05))}
 
+  .taglist{font-family:var(--mono);font-size:13.5px;color:var(--dim);margin:0;line-height:1.7}
+
+  /* Hero SQL card */
+  .hero-top{display:flex;align-items:center;gap:clamp(20px,5vw,48px);flex-wrap:wrap;margin-bottom:6px}
+  .hero-top h1{margin:0}
+  .sqlcard{flex:1 1 300px;min-width:270px;max-width:470px;margin:0;font-family:var(--mono);
+    font-size:13px;line-height:1.75;color:#cfd3f0;white-space:pre;overflow-x:auto;
+    background:linear-gradient(var(--card),var(--card2));border:1px solid var(--line2);
+    border-radius:12px;padding:16px 18px;box-shadow:0 0 34px -14px rgba(124,58,237,.6)}
+  .sqlcard .kw{color:var(--pink);font-weight:600}
+  .sqlcard .cm{color:var(--faint)}
+
+  /* Current role (DEPT) */
+  .now{border:1px solid var(--line2);border-radius:14px;padding:20px 22px;position:relative;overflow:hidden;
+    background:linear-gradient(var(--card),var(--card2))}
+  .now::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(var(--violet),var(--cyan))}
+  .now-head{font-family:var(--sans);font-weight:700;font-size:15px;color:#fff;display:flex;align-items:center;gap:9px;margin-bottom:10px}
+  .now-head .dot{width:9px;height:9px;border-radius:50%;background:#28c840;box-shadow:0 0 10px #28c840;flex:0 0 auto}
+  .now-p{font-family:var(--sans);color:var(--dim);font-size:15px;line-height:1.62;margin:0 0 14px;max-width:66ch}
+  .now-p b{color:var(--ink);font-weight:600}
+  .now-list{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:8px 20px}
+  .now-list li{font-family:var(--sans);color:var(--dim);font-size:14px;line-height:1.5;padding-left:18px;position:relative}
+  .now-list li::before{content:"▸";position:absolute;left:0;color:var(--coral)}
+  @media(max-width:560px){.now-list{grid-template-columns:1fr}}
+
+  /* Data workflow pipeline */
+  .flow{overflow-x:auto;padding:6px 2px 4px;-webkit-overflow-scrolling:touch}
+  .flow-track{display:flex;align-items:flex-start;gap:8px;min-width:max-content}
+  .stage{display:flex;flex-direction:column;gap:8px;flex:0 0 auto;width:134px}
+  .stnode{font-family:var(--sans);font-weight:700;font-size:14px;color:#fff;text-align:center;
+    padding:11px 10px;border-radius:12px;border:1px solid rgba(139,133,255,.55);
+    background:linear-gradient(180deg,#5b51d6,#4a41b8);
+    animation:stepglow 4.4s ease-in-out infinite;animation-delay:var(--d)}
+  .stage .tools{display:flex;flex-direction:column;gap:6px}
+  .stage .tools span{font-family:var(--mono);font-size:11.5px;text-align:center;color:#cfcfe6;
+    border:1px solid var(--line2);border-radius:9px;padding:7px 6px;background:#0c0c18}
+  .arrow{align-self:flex-start;margin-top:14px;font-size:16px;color:var(--faint);flex:0 0 auto;
+    animation:arrglow 4.4s ease-in-out infinite;animation-delay:var(--d)}
+  @keyframes stepglow{0%,74%,100%{box-shadow:0 0 0 0 rgba(124,58,237,0);border-color:rgba(139,133,255,.5)}
+    11%{box-shadow:0 0 22px -2px var(--violet);border-color:#cdc7ff}}
+  @keyframes arrglow{0%,74%,100%{color:var(--faint);text-shadow:none}11%{color:var(--cyan);text-shadow:0 0 10px var(--cyan)}}
+
   /* stats */
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
   .k{border:1px solid var(--line);border-radius:12px;padding:18px;background:linear-gradient(var(--card),var(--card2));
@@ -135,24 +177,63 @@
 
 <div class="wrap">
   <div class="win">
-    <div class="bar"><i></i><i></i><i></i><span>~/carlos-alvarado — portfolio</span></div>
+    <div class="bar"><i></i><i></i><i></i><span>~/carlos-alvarado · portfolio</span></div>
     <div class="pad">
 
       <!-- HERO -->
       <p class="cmd"><span class="u">carlos@dept</span><span class="d">:</span><span class="p">~</span><span class="d">$</span> <span class="c">whoami</span></p>
-      <h1>Carlos<br>Alvarado</h1>
+      <div class="hero-top">
+        <h1>Carlos<br>Alvarado</h1>
+        <pre class="sqlcard" aria-hidden="true"><span class="cm">-- daily query</span>
+<span class="kw">SELECT</span> today
+<span class="kw">FROM</span> opportunities
+<span class="kw">WHERE</span> fear <span class="kw">NOT IN</span> (<span class="kw">SELECT</span> excuse <span class="kw">FROM</span> comfort_zone)
+<span class="kw">ORDER BY</span> growth <span class="kw">DESC</span>;</pre>
+      </div>
       <p class="role">// Senior Data Technology <b>@ DEPT®</b> · ex Data Analytics Coordinator @ Scale AI<span class="cur"></span></p>
       <p class="loc"><span class="en">📍 Buenos Aires, Argentina · Remote</span><span class="es">📍 Buenos Aires, Argentina · Remoto</span></p>
       <p class="bio">
-        <span class="en">Data analyst who turns messy, multi-source information into <b>clear, automated, decision-ready insight</b>. I live in SQL — Snowflake, PostgreSQL, Redash — and I automate the boring parts. At Scale AI I built a GenAI org's data infrastructure from scratch and drove <b>$5.2M+</b> in cost savings. I also bring a geographer's <b>spatial perspective</b> to analytical work.</span>
-        <span class="es">Analista de datos que convierte información dispersa y de múltiples fuentes en <b>insight claro, automatizado y listo para decidir</b>. Vivo en SQL — Snowflake, PostgreSQL, Redash — y automatizo lo tedioso. En Scale AI construí desde cero la infraestructura de datos de una organización GenAI y generé <b>$5.2M+</b> en ahorros. También aporto la <b>perspectiva espacial</b> de un geógrafo al análisis.</span>
+        <span class="en">Data analyst who turns messy, multi-source information into <b>clear, automated, decision-ready insight</b>. I live in SQL (Snowflake, PostgreSQL, Redash) and I automate the boring parts. At Scale AI I built a GenAI org's data infrastructure from scratch and drove <b>$5.2M+</b> in cost savings. I also bring a geographer's <b>spatial perspective</b> to analytical work.</span>
+        <span class="es">Analista de datos que convierte información dispersa y de múltiples fuentes en <b>insight claro, automatizado y listo para decidir</b>. Vivo en SQL (Snowflake, PostgreSQL, Redash) y automatizo lo tedioso. En Scale AI construí desde cero la infraestructura de datos de una organización GenAI y generé <b>$5.2M+</b> en ahorros. También aporto la <b>perspectiva espacial</b> de un geógrafo al análisis.</span>
       </p>
-      <div class="chips"><span>SQL</span><span>Python</span><span>ETL</span><span class="en" style="display:inline-block">Data Automation</span><span class="es" style="display:inline-block">Automatización</span><span>Power BI</span><span>Snowflake</span><span>Airtable</span><span>GIS</span></div>
+      <p class="taglist"><span class="en">SQL / Python / ETL / Data Automation / Power BI / Snowflake / Airtable / GIS</span><span class="es">SQL / Python / ETL / Automatización de Datos / Power BI / Snowflake / Airtable / GIS</span></p>
 
-      <!-- STATS -->
-      <p class="cmd"><span class="u">carlos@dept</span><span class="d">:</span><span class="p">~</span><span class="d">$</span> <span class="c">cat impact.json</span></p>
+      <!-- DATA WORKFLOW -->
+      <p class="cmd"><span class="u">carlos@dept</span><span class="d">:</span><span class="p">~</span><span class="d">$</span> <span class="c">./data_workflow.sh</span></p>
+      <div class="flow" aria-hidden="true">
+        <div class="flow-track">
+          <div class="stage" style="--d:0s"><div class="stnode">Extract</div><div class="tools"><span>Fivetran</span><span>Delta Share</span><span>APIs (Python)</span><span>S3</span></div></div>
+          <div class="arrow" style="--d:.44s">→</div>
+          <div class="stage" style="--d:.88s"><div class="stnode">Transform</div><div class="tools"><span>SQL</span><span>Python</span><span>Matillion</span></div></div>
+          <div class="arrow" style="--d:1.32s">→</div>
+          <div class="stage" style="--d:1.76s"><div class="stnode">Load</div><div class="tools"><span>Snowflake</span><span>Sheets (W2G)</span><span>BigQuery</span></div></div>
+          <div class="arrow" style="--d:2.2s">→</div>
+          <div class="stage" style="--d:2.64s"><div class="stnode">Visualize</div><div class="tools"><span>Looker Studio</span><span>Google Sheets</span><span><span class="en">Slack (alerts)</span><span class="es">Slack (alertas)</span></span></div></div>
+          <div class="arrow" style="--d:3.08s">→</div>
+          <div class="stage" style="--d:3.52s"><div class="stnode">Orchestrate</div><div class="tools"><span>Matillion</span><span>Apps Script</span></div></div>
+        </div>
+      </div>
+
+      <!-- CURRENTLY @ DEPT -->
+      <p class="cmd"><span class="u">carlos@dept</span><span class="d">:</span><span class="p">~</span><span class="d">$</span> <span class="c">cat now.md</span></p>
+      <div class="now">
+        <div class="now-head"><span class="dot"></span><span class="en">Currently @ DEPT® · Senior Data Technology</span><span class="es">Actualmente en DEPT® · Senior Data Technology</span></div>
+        <p class="now-p">
+          <span class="en">Since joining DEPT® I've helped the team <b>migrate full reporting systems</b>, build data infrastructure from scratch, run security reviews, and shape the <b>paid media analytics</b> we're genuinely proud of. It's a place where curiosity is valued and doing things well actually matters, and I'm excited for everything still ahead to build and learn.</span>
+          <span class="es">Desde que entré a DEPT® ayudé al equipo a <b>migrar sistemas completos de reporting</b>, construir la infraestructura de datos desde cero, realizar revisiones de seguridad y dar forma a la <b>analítica de paid media</b> de la que estamos orgullosos. Es un lugar donde se valora la curiosidad y hacer las cosas bien realmente importa, y me entusiasma todo lo que queda por construir y aprender.</span>
+        </p>
+        <ul class="now-list">
+          <li><span class="en">Migrated full reporting systems to modern, reliable pipelines.</span><span class="es">Migré sistemas completos de reporting a pipelines modernos y confiables.</span></li>
+          <li><span class="en">Built data infrastructure from scratch.</span><span class="es">Construí la infraestructura de datos desde cero.</span></li>
+          <li><span class="en">Ran security reviews across data workflows.</span><span class="es">Realicé revisiones de seguridad en los flujos de datos.</span></li>
+          <li><span class="en">Shaped the paid media analytics the team relies on.</span><span class="es">Di forma a la analítica de paid media que usa el equipo.</span></li>
+        </ul>
+      </div>
+
+      <!-- STATS (Scale AI achievements) -->
+      <p class="cmd"><span class="u">carlos@dept</span><span class="d">:</span><span class="p">~</span><span class="d">$</span> <span class="c">cat scale_impact.json</span></p>
       <div class="grid">
-        <div class="k"><b>$5.2M+</b><small><span class="en">in cost savings driven at Scale AI (2024–25)</span><span class="es">en ahorros generados en Scale AI (2024–25)</span></small></div>
+        <div class="k"><b>$5.2M+</b><small><span class="en">in cost savings driven at Scale AI (2024-25)</span><span class="es">en ahorros generados en Scale AI (2024-25)</span></small></div>
         <div class="k"><b>$100K+</b><small><span class="en">saved by fixing payment-structure inefficiencies</span><span class="es">ahorrados corrigiendo ineficiencias de pago</span></small></div>
         <div class="k"><b>~50%</b><small><span class="en">manual workload cut through automation</span><span class="es">de trabajo manual eliminado con automatización</span></small></div>
         <div class="k"><b><span class="en">5+ yrs</span><span class="es">5+ años</span></b><small><span class="en">managing global datasets &amp; 700+ contractors</span><span class="es">gestionando datasets globales y 700+ contractors</span></small></div>
@@ -168,11 +249,10 @@
               <div class="t">Senior Data Technology · <span class="co">DEPT®</span></div>
               <div class="sub"><span class="en">Reporting migration · data infrastructure · paid media analytics</span><span class="es">Migración de reportes · infraestructura de datos · analítica de paid media</span></div>
             </div>
-            <div class="dt"><span class="en">Dec 2025 — Present</span><span class="es">Dic 2025 — Presente</span></div>
+            <div class="dt"><span class="en">Dec 2025 - Present</span><span class="es">Dic 2025 - Presente</span></div>
           </div>
           <ul>
-            <li><span class="en">Migrated full reporting systems and built data infrastructure from scratch.</span><span class="es">Migré sistemas completos de reporting y construí la infraestructura de datos desde cero.</span></li>
-            <li><span class="en">Ran security reviews and shaped the <b>paid media analytics</b> the team relies on.</span><span class="es">Realicé revisiones de seguridad y di forma a la <b>analítica de paid media</b> que usa el equipo.</span></li>
+            <li><span class="en">Reporting migration, data infrastructure built from scratch, security reviews, and paid media analytics.</span><span class="es">Migración de reportes, infraestructura de datos desde cero, revisiones de seguridad y analítica de paid media.</span></li>
           </ul>
         </div>
 
@@ -182,7 +262,7 @@
               <div class="t">Data Analytics Coordinator · <span class="co">Scale AI</span></div>
               <div class="sub"><span class="en">GenAI Organization</span><span class="es">Organización GenAI</span></div>
             </div>
-            <div class="dt">Jul 2023 — Jul 2025</div>
+            <div class="dt">Jul 2023 - Jul 2025</div>
           </div>
           <ul>
             <li><span class="en">Built the GenAI org's <b>data infrastructure from scratch</b> and owned the dashboards for Weekly Business Review, QM Performance and GenAI cost tracking.</span><span class="es">Construí desde cero la <b>infraestructura de datos</b> de la organización GenAI y fui dueño de los dashboards de Weekly Business Review, QM Performance y seguimiento de costos de GenAI.</span></li>
@@ -198,10 +278,10 @@
               <div class="t">Data Analytics Coordinator · <span class="co">Remotasks</span></div>
               <div class="sub">Bootcamp LATAM</div>
             </div>
-            <div class="dt">Sep 2021 — Mar 2023</div>
+            <div class="dt">Sep 2021 - Mar 2023</div>
           </div>
           <ul>
-            <li><span class="en">Owned data accuracy and integrity across multiple sites and trackers — timesheets, headcount, bug/error tracking and metadata.</span><span class="es">Responsable de la precisión e integridad de los datos en múltiples sitios y trackers — timesheets, headcount, seguimiento de bugs/errores y metadata.</span></li>
+            <li><span class="en">Owned data accuracy and integrity across multiple sites and trackers: timesheets, headcount, bug/error tracking and metadata.</span><span class="es">Responsable de la precisión e integridad de los datos en múltiples sitios y trackers: timesheets, headcount, seguimiento de bugs/errores y metadata.</span></li>
             <li><span class="en">Automated site-leader reporting with Snowflake, Redash, Tableau, Airtable and Google Data Studio, reducing man-hours.</span><span class="es">Automaticé los reportes de los líderes de sitio con Snowflake, Redash, Tableau, Airtable y Google Data Studio, reduciendo horas de trabajo.</span></li>
             <li><span class="en">Wrote and maintained daily SQL queries for operational insight; managed a pool of site leaders and trainers toward targets.</span><span class="es">Escribí y mantuve consultas SQL diarias para insights operativos; gestioné un grupo de líderes de sitio y trainers hacia sus objetivos.</span></li>
           </ul>
@@ -237,7 +317,7 @@
     </div>
   </div>
 
-  <footer><span class="en">Built with</span><span class="es">Hecho con</span> <b>Terminal Neón</b> ◆ &nbsp;·&nbsp; Carlos Alvarado — Senior Data Technology</footer>
+  <footer><span class="en">Built with</span><span class="es">Hecho con</span> <b>Terminal Neón</b> ◆ &nbsp;·&nbsp; Carlos Alvarado · Senior Data Technology</footer>
 </div>
 
 <script>
